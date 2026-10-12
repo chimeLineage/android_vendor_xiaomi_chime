@@ -539,204 +539,22 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/chime/proprietary/vendor/radio/qcril_database/upgrade/8_version_update_ecc_table.sql:$(TARGET_COPY_OUT_VENDOR)/radio/qcril_database/upgrade/8_version_update_ecc_table.sql
 
 PRODUCT_PACKAGES += \
-    btaudio_offload_if \
-    eglSubDriverAndroid \
-    libEGL_adreno \
-    libGLESv1_CM_adreno \
-    libGLESv2_adreno \
-    libq3dtools_adreno \
-    libq3dtools_esx \
-    android.hardware.bluetooth@1.0-impl-qti \
-    audio.bluetooth_qti.default \
-    fingerprint.silead.default \
-    sound_trigger.primary.bengal \
-    vendor.qti.hardware.bluetooth_audio@2.0-impl \
-    vendor.qti.hardware.bluetooth_audio@2.1-impl \
-    vendor.qti.hardware.bluetooth_sar@1.1-impl \
-    vendor.qti.hardware.btconfigstore@1.0-impl \
-    vendor.qti.hardware.btconfigstore@2.0-impl \
-    vendor.qti.hardware.capabilityconfigstore@1.0-impl \
-    vendor.qti.hardware.sensorscalibrate@1.0-impl \
-    vulkan.adreno \
-    libAlacSwDec \
-    libApeSwDec \
     libC2D2 \
-    libCB \
-    libFlacSwDec \
-    libMpeg4SwEncoder \
-    libMpeghSwEnc \
-    libOmxAacDec \
-    libOmxAlacDec \
-    libOmxAlacDecSw \
-    libOmxAmrDec \
-    libOmxAmrwbplusDec \
-    libOmxApeDec \
-    libOmxApeDecSw \
-    libOmxEvrcDec \
-    libOmxG711Dec \
-    libOmxMpeghEncSw \
-    libOmxQcelp13Dec \
-    libOmxSwVdec \
-    libOmxSwVencMpeg4 \
-    libOmxWmaDec \
-    libOpenCL \
-    libQSEEComAPI \
-    libVkLayer_q3dtools \
-    libacdb-fts \
-    libacdbloader \
-    libacdbrtac \
-    libadiertac \
-    libadreno_app_profiles \
     libadreno_utils \
-    libadsp_default_listener \
-    libadsprpc \
-    libasn1cper \
-    libasn1crt \
-    libasn1crtx \
-    libaudcal \
-    libaudio_log_utils \
-    libaudioparsers \
-    libbase64 \
-    libbitmlengine \
-    libbluetooth_audio_session_qti \
-    libbluetooth_audio_session_qti_2_1 \
-    libbtnv \
     libc2d30_bltlib \
-    libcamera_nn_stub \
     libcamxexternalformatutils \
-    libcamxfacialfeatures \
-    libcamxfdalgo \
-    libcamxfdengine \
-    libcamxifestriping \
-    libcamximageformatutils \
-    libcamxncs \
-    libcamxstatscore \
-    libcamxswispiqmodule \
-    libcamxswprocessalgo \
-    libcamxtintlessalgo \
-    libcapiv2svacnn \
-    libcapiv2svarnn \
-    libcapiv2vop \
-    libcdfw \
-    libcdfw_remote_api \
-    libcdsp_default_listener \
     libcdsprpc \
-    libcert_parse.wpa_s \
-    libconfigdb \
-    libcpion \
-    libdiag \
-    libdsi_netctrl \
-    libdsutils \
     libfastcvdsp_stub \
     libfastcvopt \
-    libgcs-calwrapper \
-    libgcs-ipc \
-    libgcs-osal \
-    libgcs \
-    libgps.utils \
-    libgpudataproducer \
     libgsl \
-    libhdmipassthru \
-    libidl \
-    liblistensoundmodel2 \
-    libllvm-glnext \
-    libllvm-qcom \
-    libmdmdetect \
-    libmdsprpc \
-    libminkdescriptor \
-    libminksocket \
-    libmm-color-convertor \
-    libmmcamera_cac3 \
-    libmmcamera_faceproc \
-    libmmcamera_faceproc2 \
-    libmmcamera_lscv35 \
-    libmmcamera_mfnr \
-    libmmcamera_mfnr_t4 \
     libmmosal_vendor \
-    libmulawdec \
-    libnetmgr \
-    liboemcrypto \
-    libofflinelog \
-    libopencv \
-    libperfconfig \
-    libperfgluelayer \
-    libperfioctl \
-    libqcbor \
-    libqcci_legacy \
-    libqcmaputils \
-    libqdi \
-    libqdp \
-    libqmi \
-    libqmi_cci \
-    libqmi_client_helper \
-    libqmi_client_qmux \
-    libqmi_common_so \
-    libqmi_csi \
-    libqmi_encdec \
-    libqmi_legacy \
-    libqmiservices \
-    libqrtr \
-    libqti-perfd-client \
-    libqti-perfd \
-    libqti-util \
-    libqtigef \
-    libscveCommon \
-    libscveCommon_stub \
-    libscveObjectSegmentation \
-    libscveObjectSegmentation_stub \
-    libscveObjectTracker \
-    libscveObjectTracker_stub \
-    libsdsprpc \
-    libsensorcal \
-    libsensorslog \
-    libsl_fp_impl \
-    libsns_fastRPC_util \
-    libsnsapi \
-    libsnsdiaglog \
-    libsoc_helper \
-    libsoc_helper_jni \
-    libssc \
-    libssc_default_listener \
-    libswvdec \
-    libsysmon_cdsp_skel \
-    libthermalclient \
-    libtrustedapploader \
     libwfddisplayconfig_proprietary \
-    libxml \
-    libwvdrmengine \
-    sensors.ssc \
-    libasphere \
-    libmisoundfx \
-    vendor.qti.hardware.bluetooth_sar@1.0 \
-    vendor.qti.hardware.bluetooth_sar@1.1 \
     vendor.qti.hardware.dsp@1.0 \
-    vendor.qti.hardware.fingerprint@1.0 \
-    vendor.qti.hardware.sensorscalibrate@1.0 \
-    vendor.qti.hardware.vpp@1.1 \
-    vendor.qti.hardware.vpp@1.2 \
-    vendor.qti.memory.pasrmanager@1.0 \
-    vendor.qti.memory.pasrmanager@1.1 \
-    vendor.qti.qspmhal@1.0 \
-    fingerprint.default \
-    libOmxDsdDec \
-    libOmxMpeghDecSw \
     libOmxVideoDSMode \
-    libadm \
-    libaudioalsa \
-    libaudioconfigstore \
-    libcppf \
-    libdrc \
-    libdsd2pcm \
-    libfastcrc \
-    libsmwrapper \
-    libsurround_3mic_proc \
     libwfdcommonutils_proprietary \
     libwfdmmservice_proprietary \
     libwfdutils_proprietary \
-    libqcbassboost \
-    libqcreverb \
-    libqcvirt \
-    libshoebox \
+    btaudio_offload_if \
     com.qti.eeprom.citrus_ofilm_ov8856_front_eeprom \
     com.qti.eeprom.citrus_sunny_ov8856_front_eeprom \
     com.qti.eeprom.lime_ofilm_ov8856_front_eeprom \
@@ -829,23 +647,41 @@ PRODUCT_PACKAGES += \
     com.qualcomm.qti.uceservice@2.2 \
     com.qualcomm.qti.uceservice@2.3 \
     deviceInfoServiceModule \
+    eglSubDriverAndroid \
+    libEGL_adreno \
+    libGLESv1_CM_adreno \
+    libGLESv2_adreno \
+    libq3dtools_adreno \
+    libq3dtools_esx \
+    android.hardware.bluetooth@1.0-impl-qti \
     android.hardware.gatekeeper@1.0-impl-qti \
     android.hardware.gnss@2.1-impl-qti \
+    audio.bluetooth_qti.default \
     camera.qcom \
     com.dsi.ant@1.0-impl \
     com.qti.chi.override \
     fingerprint.bengal \
     fingerprint.fpc.default \
+    fingerprint.silead.default \
     focal_fingerprint.focal.default \
     gf_fingerprint.goodix.default \
+    sound_trigger.primary.bengal \
     vendor.qti.esepowermanager@1.1-impl \
     vendor.qti.gnss@4.0-impl \
     vendor.qti.hardware.alarm@1.0-impl \
+    vendor.qti.hardware.bluetooth_audio@2.0-impl \
+    vendor.qti.hardware.bluetooth_audio@2.1-impl \
+    vendor.qti.hardware.bluetooth_sar@1.1-impl \
+    vendor.qti.hardware.btconfigstore@1.0-impl \
+    vendor.qti.hardware.btconfigstore@2.0-impl \
+    vendor.qti.hardware.capabilityconfigstore@1.0-impl \
     vendor.qti.hardware.fm@1.0-impl \
     vendor.qti.hardware.qccvndhal@1.0-impl \
     vendor.qti.hardware.qseecom@1.0-impl \
     vendor.qti.hardware.qteeconnector@1.0-impl \
+    vendor.qti.hardware.sensorscalibrate@1.0-impl \
     vendor.qti.hardware.soter@1.0-impl \
+    vulkan.adreno \
     lib-imscmservice \
     lib-imsdpl \
     lib-imsqimf \
@@ -859,19 +695,49 @@ PRODUCT_PACKAGES += \
     lib-rtpsl \
     lib-siputility \
     lib-uceservice \
+    libAlacSwDec \
+    libApeSwDec \
+    libCB \
+    libFlacSwDec \
     libGPQTEEC_vendor \
     libGPTEE_vendor \
     libGPreqcancel \
     libGPreqcancel_svc \
     libHalSuperSensorServer \
     libI420colorconvert \
+    libMpeg4SwEncoder \
+    libMpeghSwEnc \
+    libOmxAacDec \
+    libOmxAlacDec \
+    libOmxAlacDecSw \
+    libOmxAmrDec \
+    libOmxAmrwbplusDec \
+    libOmxApeDec \
+    libOmxApeDecSw \
+    libOmxEvrcDec \
+    libOmxG711Dec \
+    libOmxMpeghEncSw \
+    libOmxQcelp13Dec \
+    libOmxSwVdec \
+    libOmxSwVencMpeg4 \
+    libOmxWmaDec \
+    libOpenCL \
+    libQSEEComAPI \
     libQTEEConnector_listener \
     libQTEEConnector_vendor \
     libSecureUILib \
     libStDrvInt \
     libSuperSensor \
     libSuperSensorCPU \
+    libVkLayer_q3dtools \
     lib_lowlight \
+    libacdb-fts \
+    libacdbloader \
+    libacdbrtac \
+    libadiertac \
+    libadreno_app_profiles \
+    libadsp_default_listener \
+    libadsprpc \
     libaidenoiser \
     libalCFR \
     libalLDC \
@@ -879,20 +745,52 @@ PRODUCT_PACKAGES += \
     libanc_dc_base \
     libaoa \
     libarcsoft_beautyshot \
+    libasn1cper \
+    libasn1crt \
+    libasn1crtx \
+    libaudcal \
+    libaudio_log_utils \
+    libaudioparsers \
+    libbase64 \
     libbatching \
     libbeauty_face_interface \
+    libbitmlengine \
+    libbluetooth_audio_session_qti \
+    libbluetooth_audio_session_qti_2_1 \
+    libbtnv \
     libc++_shared \
     libc++_shared_vf \
     libcacertclient \
+    libcamera_nn_stub \
     libcamera_scene \
     libcamerapostproc \
+    libcamxfacialfeatures \
+    libcamxfdalgo \
+    libcamxfdengine \
+    libcamxifestriping \
+    libcamximageformatutils \
+    libcamxncs \
+    libcamxstatscore \
+    libcamxswispiqmodule \
+    libcamxswprocessalgo \
+    libcamxtintlessalgo \
+    libcapiv2svacnn \
+    libcapiv2svarnn \
+    libcapiv2vop \
+    libcdfw \
+    libcdfw_remote_api \
+    libcdsp_default_listener \
+    libcert_parse.wpa_s \
     libchilog \
     libcne \
     libcneapiclient \
     libcneoplookup \
     libcneqmiutils \
     libcom.qti.chinodeutils \
+    libconfigdb \
+    libcpion \
     libdataitems \
+    libdiag \
     libdisp-aba \
     libdisplayqos \
     libdisplayskuutils \
@@ -901,7 +799,13 @@ PRODUCT_PACKAGES += \
     libdpps \
     libdrmfs \
     libdrmtime \
+    libdsi_netctrl \
+    libdsutils \
     libft2vendor \
+    libgcs-calwrapper \
+    libgcs-ipc \
+    libgcs-osal \
+    libgcs \
     libgdtap \
     libgeofencing \
     libgf_ca \
@@ -909,9 +813,13 @@ PRODUCT_PACKAGES += \
     libgnss \
     libgnsspps \
     libgoodixhwfingerprint \
+    libgps.utils \
+    libgpudataproducer \
+    libhdmipassthru \
     libhdr_tm \
     libhexagon_nn_stub \
     libicuucts \
+    libidl \
     libipebpsstriping \
     libizat_client_api \
     libizat_core \
@@ -921,6 +829,9 @@ PRODUCT_PACKAGES += \
     libkeymasterprovision \
     libkeymasterutils \
     liblbs_core \
+    liblistensoundmodel2 \
+    libllvm-glnext \
+    libllvm-qcom \
     libloc_api_v02 \
     libloc_api_wds \
     libloc_core \
@@ -932,27 +843,65 @@ PRODUCT_PACKAGES += \
     liblowi_wifihal \
     liblqe \
     libmctfengine_stub \
+    libmdmdetect \
+    libmdsprpc \
     libmiStereoFactoryRemapLib \
     libmiai_supernight \
     libmialgoengine \
     libmibokeh_712 \
+    libminkdescriptor \
+    libminksocket \
+    libmm-color-convertor \
+    libmmcamera_cac3 \
+    libmmcamera_faceproc \
+    libmmcamera_faceproc2 \
+    libmmcamera_lscv35 \
+    libmmcamera_mfnr \
+    libmmcamera_mfnr_t4 \
     libmpbase \
+    libmulawdec \
+    libnetmgr \
     libnetmgr_common \
     libnetmgr_nr_fusion \
     libnetmgr_rmnet_ext \
     libnlnetmgr \
+    liboemcrypto \
+    libofflinelog \
+    libopencv \
     libopestriping \
     libops \
     libpdmapper \
     libpdnotifier \
+    libperfconfig \
+    libperfgluelayer \
+    libperfioctl \
     libperipheral_client \
+    libqcbor \
     libqcc_file_agent \
+    libqcci_legacy \
+    libqcmaputils \
     libqcrilFramework \
     libqcrildatactl \
+    libqdi \
     libqdma_file_agent \
+    libqdp \
     libqisl \
+    libqmi \
+    libqmi_cci \
+    libqmi_client_helper \
+    libqmi_client_qmux \
+    libqmi_common_so \
+    libqmi_csi \
+    libqmi_encdec \
+    libqmi_legacy \
+    libqmiservices \
+    libqrtr \
     libqseed3 \
     libqsocket \
+    libqti-perfd-client \
+    libqti-perfd \
+    libqti-util \
+    libqtigef \
     libqtikeymaster4 \
     librcc \
     libril-qc-hal-qmi \
@@ -962,27 +911,48 @@ PRODUCT_PACKAGES += \
     libril-qcril-hook-oem \
     librilqmiservices \
     librpmb \
+    libscveCommon \
+    libscveCommon_stub \
+    libscveObjectSegmentation \
+    libscveObjectSegmentation_stub \
+    libscveObjectTracker \
+    libscveObjectTracker_stub \
     libsdk_sr \
     libsdm-color \
     libsdm-colormgr-algo \
     libsdm-diag \
     libsdm-disp-vndapis \
     libsdmextension \
+    libsdsprpc \
     libsecureui \
     libsecureui_svcsock \
+    libsensorcal \
+    libsensorslog \
     libsettings \
+    libsl_fp_impl \
     libslimclient \
     libsns_device_mode_stub \
+    libsns_fastRPC_util \
     libsns_low_lat_stream_stub \
     libsns_registry_skel \
+    libsnsapi \
+    libsnsdiaglog \
+    libsoc_helper \
+    libsoc_helper_jni \
+    libssc \
+    libssc_default_listener \
     libssd \
     libst_sr_models \
     libswregistrationalgo \
+    libswvdec \
     libsynergy_loc_api \
+    libsysmon_cdsp_skel \
     libsystem_health_mon \
     libtfestriping \
+    libthermalclient \
     libtime_genoff \
     libtinyxml2_1 \
+    libtrustedapploader \
     libtzdrmgenprov \
     libvideofilter_only \
     libvidhance \
@@ -994,13 +964,18 @@ PRODUCT_PACKAGES += \
     libwqe \
     libwvhidl \
     libxmi_high_dynamic_range \
+    libxml \
     libxml2_vendor \
     libxtadapter \
     libxtwifi_server_protocol \
     libxtwifi_server_protocol_uri_v3 \
+    libwvdrmengine \
     qcrild_librilutils \
     qtibus \
     qtimutex \
+    sensors.ssc \
+    libasphere \
+    libmisoundfx \
     unnhal-acc-adreno \
     unnhal-acc-common \
     unnhal-acc-hvx \
@@ -1028,6 +1003,8 @@ PRODUCT_PACKAGES += \
     vendor.qti.gnss@4.0-service \
     vendor.qti.gnss@4.0 \
     vendor.qti.hardware.alarm@1.0 \
+    vendor.qti.hardware.bluetooth_sar@1.0 \
+    vendor.qti.hardware.bluetooth_sar@1.1 \
     vendor.qti.hardware.cacert@1.0 \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
     vendor.qti.hardware.data.cne.internal.api@1.0 \
@@ -1040,6 +1017,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.data.latency@1.0 \
     vendor.qti.hardware.data.lce@1.0 \
     vendor.qti.hardware.data.qmi@1.0 \
+    vendor.qti.hardware.fingerprint@1.0 \
     vendor.qti.hardware.fm@1.0_vendor \
     vendor.qti.hardware.mwqemadapter@1.0 \
     vendor.qti.hardware.qccsyshal@1.0 \
@@ -1077,9 +1055,12 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.radio.uim_remote_client@1.1 \
     vendor.qti.hardware.radio.uim_remote_client@1.2 \
     vendor.qti.hardware.radio.uim_remote_server@1.0 \
+    vendor.qti.hardware.sensorscalibrate@1.0 \
     vendor.qti.hardware.slmadapter@1.0 \
     vendor.qti.hardware.soter@1.0 \
     vendor.qti.hardware.tui_comm@1.0 \
+    vendor.qti.hardware.vpp@1.1 \
+    vendor.qti.hardware.vpp@1.2 \
     vendor.qti.ims.callcapability@1.0 \
     vendor.qti.ims.callinfo@1.0 \
     vendor.qti.ims.factory@1.0 \
@@ -1092,7 +1073,10 @@ PRODUCT_PACKAGES += \
     vendor.qti.imsrtpservice@3.0_vendor \
     vendor.qti.latency@2.0 \
     vendor.qti.latency@2.1 \
+    vendor.qti.memory.pasrmanager@1.0 \
+    vendor.qti.memory.pasrmanager@1.1 \
     vendor.qti.qspmhal@1.0-impl \
+    vendor.qti.qspmhal@1.0 \
     vendor.silead.hardware.fingerprintext@1.0 \
     vendor_lib_rfsa_adsp_capi_v2_aptX_CLHDADV_Encoder_so \
     vendor_lib_rfsa_adsp_capi_v2_aptX_CLHDAD_Speech_Decoder_so \
@@ -1115,22 +1099,22 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_misound_res_bin \
     vendor_lib_rfsa_adsp_misound_res_headphone_bin \
     com.qualcomm.qti.dpm.api@1.0 \
-    libdiag_system \
-    libdpmctmgr \
-    libdpmfdmgr \
-    libdpmframework \
-    libdpmtcm \
-    libmmosal \
-    libmmparser_lite \
-    vendor.qti.diaghal@1.0 \
     fm_helium \
     lib-imsvideocodec \
     lib-imsvt \
     lib-imsvtextutils \
     lib-imsvtutils \
+    libdiag_system \
+    libdpmctmgr \
+    libdpmfdmgr \
+    libdpmframework \
+    libdpmtcm \
     libfm-hci \
     libimscamera_jni \
     libimsmedia_jni \
+    libmmosal \
+    libmmparser_lite \
+    vendor.qti.diaghal@1.0 \
     vendor.qti.hardware.fm@1.0 \
     vendor.qti.imsrtpservice@3.0 \
     CACertService \
