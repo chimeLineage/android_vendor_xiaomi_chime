@@ -629,11 +629,16 @@ PRODUCT_PACKAGES += \
     libdsutils \
     libfastcvdsp_stub \
     libfastcvopt \
+    libgcs-calwrapper \
+    libgcs-ipc \
+    libgcs-osal \
+    libgcs \
     libgps.utils \
     libgpudataproducer \
     libgsl \
     libhdmipassthru \
     libidl \
+    liblistensoundmodel2 \
     libllvm-glnext \
     libllvm-qcom \
     libmdmdetect \
@@ -648,6 +653,7 @@ PRODUCT_PACKAGES += \
     libmmcamera_mfnr \
     libmmcamera_mfnr_t4 \
     libmmosal_vendor \
+    libmulawdec \
     libnetmgr \
     liboemcrypto \
     libofflinelog \
@@ -722,12 +728,6 @@ PRODUCT_PACKAGES += \
     libdrc \
     libdsd2pcm \
     libfastcrc \
-    libgcs-calwrapper \
-    libgcs-ipc \
-    libgcs-osal \
-    libgcs \
-    liblistensoundmodel2 \
-    libmulawdec \
     libsmwrapper \
     libsurround_3mic_proc \
     libwfdcommonutils_proprietary \
