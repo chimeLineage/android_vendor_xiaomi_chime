@@ -551,6 +551,7 @@ PRODUCT_PACKAGES += \
     fingerprint.silead.default \
     sound_trigger.primary.bengal \
     vendor.qti.hardware.bluetooth_audio@2.0-impl \
+    vendor.qti.hardware.bluetooth_audio@2.1-impl \
     vendor.qti.hardware.bluetooth_sar@1.1-impl \
     vendor.qti.hardware.btconfigstore@1.0-impl \
     vendor.qti.hardware.btconfigstore@2.0-impl \
@@ -581,6 +582,10 @@ PRODUCT_PACKAGES += \
     libOpenCL \
     libQSEEComAPI \
     libVkLayer_q3dtools \
+    libacdb-fts \
+    libacdbloader \
+    libacdbrtac \
+    libadiertac \
     libadreno_app_profiles \
     libadreno_utils \
     libadsp_default_listener \
@@ -588,6 +593,9 @@ PRODUCT_PACKAGES += \
     libasn1cper \
     libasn1crt \
     libasn1crtx \
+    libaudcal \
+    libaudio_log_utils \
+    libaudioparsers \
     libbase64 \
     libbitmlengine \
     libbluetooth_audio_session_qti \
@@ -624,6 +632,7 @@ PRODUCT_PACKAGES += \
     libgps.utils \
     libgpudataproducer \
     libgsl \
+    libhdmipassthru \
     libidl \
     libllvm-glnext \
     libllvm-qcom \
@@ -664,6 +673,7 @@ PRODUCT_PACKAGES += \
     libqti-perfd-client \
     libqti-perfd \
     libqti-util \
+    libqtigef \
     libscveCommon \
     libscveCommon_stub \
     libscveObjectSegmentation \
@@ -689,6 +699,8 @@ PRODUCT_PACKAGES += \
     libxml \
     libwvdrmengine \
     sensors.ssc \
+    libasphere \
+    libmisoundfx \
     vendor.qti.hardware.bluetooth_sar@1.0 \
     vendor.qti.hardware.bluetooth_sar@1.1 \
     vendor.qti.hardware.dsp@1.0 \
@@ -700,20 +712,12 @@ PRODUCT_PACKAGES += \
     vendor.qti.memory.pasrmanager@1.1 \
     vendor.qti.qspmhal@1.0 \
     fingerprint.default \
-    vendor.qti.hardware.bluetooth_audio@2.1-impl \
     libOmxDsdDec \
     libOmxMpeghDecSw \
     libOmxVideoDSMode \
-    libacdb-fts \
-    libacdbloader \
-    libacdbrtac \
-    libadiertac \
     libadm \
-    libaudcal \
-    libaudio_log_utils \
     libaudioalsa \
     libaudioconfigstore \
-    libaudioparsers \
     libcppf \
     libdrc \
     libdsd2pcm \
@@ -722,17 +726,13 @@ PRODUCT_PACKAGES += \
     libgcs-ipc \
     libgcs-osal \
     libgcs \
-    libhdmipassthru \
     liblistensoundmodel2 \
     libmulawdec \
-    libqtigef \
     libsmwrapper \
     libsurround_3mic_proc \
     libwfdcommonutils_proprietary \
     libwfdmmservice_proprietary \
     libwfdutils_proprietary \
-    libasphere \
-    libmisoundfx \
     libqcbassboost \
     libqcreverb \
     libqcvirt \
