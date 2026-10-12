@@ -926,6 +926,7 @@ PRODUCT_PACKAGES += \
     libsns_low_lat_stream_stub \
     libsns_registry_skel \
     libssd \
+    libst_sr_models \
     libswregistrationalgo \
     libsynergy_loc_api \
     libsystem_health_mon \
