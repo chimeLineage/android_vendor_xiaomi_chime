@@ -699,13 +699,11 @@ PRODUCT_PACKAGES += \
     vendor.qti.memory.pasrmanager@1.0 \
     vendor.qti.memory.pasrmanager@1.1 \
     vendor.qti.qspmhal@1.0 \
-    audio.primary.bengal \
     fingerprint.default \
     vendor.qti.hardware.bluetooth_audio@2.1-impl \
     libOmxDsdDec \
     libOmxMpeghDecSw \
     libOmxVideoDSMode \
-    liba2dpoffload \
     libacdb-fts \
     libacdbloader \
     libacdbrtac \
@@ -716,28 +714,19 @@ PRODUCT_PACKAGES += \
     libaudioalsa \
     libaudioconfigstore \
     libaudioparsers \
-    libbatterylistener \
-    libcirrusspkrprot \
-    libcomprcapture \
     libcppf \
     libdrc \
     libdsd2pcm \
-    libexthwplugin \
     libfastcrc \
     libgcs-calwrapper \
     libgcs-ipc \
     libgcs-osal \
     libgcs \
-    libhdmiedid \
     libhdmipassthru \
-    libhfp \
     liblistensoundmodel2 \
     libmulawdec \
     libqtigef \
     libsmwrapper \
-    libsndmonitor \
-    libspkrprot \
-    libssrec \
     libsurround_3mic_proc \
     libwfdcommonutils_proprietary \
     libwfdmmservice_proprietary \
